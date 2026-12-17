@@ -41,4 +41,4 @@ Search by name and email. Click a column heading twice to reverse the sort. Add 
 | 62–80 s | Open the localhost list. Click Edit on a sample row, change its notes and save. | Here is the same flow in the browser. The form loads the contact, and the list shows a confirmation after I save. |
 | 80–95 s | Scroll through public/index.php, bootstrap.php and Database.php. | The front controller starts the request. The autoloader locates each class, and the database singleton reuses one PDO connection per request. |
 
-Homework 11 demo — recording pending.
+[Homework 11 demo](https://youtu.be/3rI7soZB_GQ).
