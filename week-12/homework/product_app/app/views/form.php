@@ -8,7 +8,7 @@
 </select></label>
 <?php if (!$categories): ?><a href="?s=categories&a=create">Create a category first</a><?php endif ?>
 <?php if (!empty($item['image'])): ?><img src="uploads/<?= h($item['image']) ?>" alt="Current image"> Leave blank to keep this image.<?php endif ?>
-<label>Image � JPEG, PNG or GIF up to 2 MB<input type="file" name="image" accept="image/jpeg,image/png,image/gif"></label>
+<label>Image · JPEG, PNG or GIF up to 2 MB<input type="file" name="image" accept="image/jpeg,image/png,image/gif"></label>
 <?php endif ?>
 <label>Description<textarea name="description" rows="4" maxlength="3000"><?= h($item['description']??'') ?></textarea></label>
 <div><button>Save <?= h(strtolower($label)) ?></button> <a href="<?= h($home) ?>">Cancel</a></div></form>

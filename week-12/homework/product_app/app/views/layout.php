@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title><?= h(ucfirst($section)) ?> � Form Studio</title><link rel="stylesheet" href="css/style.css"></head>
-<body><header><nav><strong>? Form Studio</strong>
+<title><?= h(ucfirst($section)) ?> · Form Studio</title><link rel="stylesheet" href="css/style.css"></head>
+<body><header><nav><strong>◒ Form Studio</strong>
 <?php foreach (['products','categories'] as $s): ?>
 <a class="<?= $section===$s?'active':'' ?>" href="?s=<?= h($s) ?>"><?= h(ucfirst($s)) ?></a>
 <?php endforeach ?></nav></header>

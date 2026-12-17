@@ -1,6 +1,6 @@
-# Form Studio - Product Management System
+# Form Studio — Product Management System
 
-INS3064 � Homework 12 � Nguy?n D?c Th?nh � 24070637
+INS3064 · Homework 12 · Nguyễn Đức Thịnh · 24070637
 
 ## Standard XAMPP setup
 
@@ -20,4 +20,4 @@ INS3064 � Homework 12 � Nguy?n D?c Th?nh � 24070637
 
 The entry point is public/index.php. The controllers share request handling and flash messages in app/core/Controller.php. ProductModel uses a prepared COUNT and a paginated LEFT JOIN. Upload checks the file content and extension, generates a random name and removes obsolete images after successful changes.
 
-Homework 12 demo - recording pending.
+Homework 12 demo — recording pending.
