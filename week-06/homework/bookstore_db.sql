@@ -1,3 +1,11 @@
+-- Nguyen Duc Thinh | 24070637 | Homework 6: Online bookstore
+-- Import once into an empty bookstore_db.
+-- 1NF: one value per field; author and category memberships have their own rows.
+-- 2NF: order quantity and sale price depend on the entire (order_id, book_id) key.
+-- 3NF: publisher information belongs to publishers, customer details to customers.
+-- Totals are calculated in views from the prices recorded at purchase.
+CREATE DATABASE IF NOT EXISTS bookstore_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE bookstore_db;
 -- phpMyAdmin SQL Dump
 -- version 5.2.1
 -- https://www.phpmyadmin.net/
@@ -62,7 +70,7 @@ CREATE TABLE `books` (
   `stock` int(11) NOT NULL DEFAULT 0,
   `publication_date` date NOT NULL,
   `publisher_id` int(10) UNSIGNED NOT NULL
-) ;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
 --
 -- Dumping data for table `books`
@@ -223,7 +231,7 @@ CREATE TABLE `order_items` (
   `book_id` int(10) UNSIGNED NOT NULL,
   `quantity` int(11) NOT NULL DEFAULT 1,
   `unit_price` decimal(10,2) NOT NULL
-) ;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
 --
 -- Dumping data for table `order_items`
@@ -310,7 +318,7 @@ CREATE TABLE `reviews` (
   `rating` tinyint(4) NOT NULL,
   `comment_text` text DEFAULT NULL,
   `review_date` datetime NOT NULL DEFAULT current_timestamp()
-) ;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
 --
 -- Dumping data for table `reviews`
@@ -335,7 +343,7 @@ INSERT INTO `reviews` (`review_id`, `customer_id`, `book_id`, `rating`, `comment
 --
 DROP TABLE IF EXISTS `order_item_details`;
 
-CREATE ALGORITHM=UNDEFINED DEFINER=`root`@`localhost` SQL SECURITY INVOKER VIEW `order_item_details`  AS SELECT `order_items`.`order_id` AS `order_id`, `order_items`.`book_id` AS `book_id`, `order_items`.`quantity` AS `quantity`, `order_items`.`unit_price` AS `unit_price`, cast(`order_items`.`quantity` * `order_items`.`unit_price` as decimal(12,2)) AS `subtotal` FROM `order_items` ;
+CREATE ALGORITHM=UNDEFINED SQL SECURITY INVOKER VIEW `order_item_details`  AS SELECT `order_items`.`order_id` AS `order_id`, `order_items`.`book_id` AS `book_id`, `order_items`.`quantity` AS `quantity`, `order_items`.`unit_price` AS `unit_price`, cast(`order_items`.`quantity` * `order_items`.`unit_price` as decimal(12,2)) AS `subtotal` FROM `order_items` ;
 
 -- --------------------------------------------------------
 
@@ -344,7 +352,7 @@ CREATE ALGORITHM=UNDEFINED DEFINER=`root`@`localhost` SQL SECURITY INVOKER VIEW 
 --
 DROP TABLE IF EXISTS `order_summary`;
 
-CREATE ALGORITHM=UNDEFINED DEFINER=`root`@`localhost` SQL SECURITY INVOKER VIEW `order_summary`  AS SELECT `o`.`order_id` AS `order_id`, `o`.`customer_id` AS `customer_id`, `o`.`order_date` AS `order_date`, `o`.`status` AS `status`, `o`.`shipping_address` AS `shipping_address`, cast(coalesce(sum(`oi`.`quantity` * `oi`.`unit_price`),0.00) as decimal(12,2)) AS `total` FROM (`orders` `o` left join `order_items` `oi` on(`oi`.`order_id` = `o`.`order_id`)) GROUP BY `o`.`order_id`, `o`.`customer_id`, `o`.`order_date`, `o`.`status`, `o`.`shipping_address` ;
+CREATE ALGORITHM=UNDEFINED SQL SECURITY INVOKER VIEW `order_summary`  AS SELECT `o`.`order_id` AS `order_id`, `o`.`customer_id` AS `customer_id`, `o`.`order_date` AS `order_date`, `o`.`status` AS `status`, `o`.`shipping_address` AS `shipping_address`, cast(coalesce(sum(`oi`.`quantity` * `oi`.`unit_price`),0.00) as decimal(12,2)) AS `total` FROM (`orders` `o` left join `order_items` `oi` on(`oi`.`order_id` = `o`.`order_id`)) GROUP BY `o`.`order_id`, `o`.`customer_id`, `o`.`order_date`, `o`.`status`, `o`.`shipping_address` ;
 
 --
 -- Indexes for dumped tables
@@ -522,3 +530,7 @@ COMMIT;
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
 /*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
+
+ALTER TABLE books ADD CHECK (price > 0), ADD CHECK (stock >= 0);
+ALTER TABLE reviews ADD CHECK (rating BETWEEN 1 AND 5);
+ALTER TABLE order_items ADD CHECK (quantity > 0), ADD CHECK (unit_price >= 0);

@@ -1,7 +1,7 @@
 # Online Bookstore — Entity-Relationship Design
 
-**Name:** [YOUR FULL NAME]  
-**Student ID:** [YOUR STUDENT ID]  
+**Name:** Nguyen Duc Thinh  
+**Student ID:** 24070637  
 **Assignment:** Homework 6 — INS3064  
 **Date:** 2026-10-18
 

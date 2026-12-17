@@ -1,6 +1,6 @@
 /*
- * Name: [YOUR FULL NAME]
- * Student ID: [YOUR STUDENT ID]
+ * Name: Nguyen Duc Thinh
+ * Student ID: 24070637
  * Assignment: Homework 7 - Advanced SQL (INS3064)
  * Date: 2026-10-26
  * Database: bookstore_db (from Homework 6)
