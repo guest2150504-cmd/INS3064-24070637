@@ -20,7 +20,7 @@
 | [06](week-06/) | Homework 06 — Bookstore database and ERD | [Source](week-06/homework/) | [Homework 06 demo](https://youtu.be/5o7L1IxZKIc) |
 | [07](week-07/) | Homework 07 — Advanced bookstore queries | [Source](week-07/homework/) | [Homework 07 demo](https://youtu.be/1u7Hg6U-62I) |
 | [09](week-09/) | Homework 09 — Robust calculator | [Source](week-09/homework/) | [Homework 09 demo](https://youtu.be/IRXWvaA65_k) |
-| [10](week-10/) | Homework 10 — Contact manager with PDO | [Source](week-10/homework/) | Replacement video needed |
+| [10](week-10/) | Homework 10 — Contact manager with PDO | [Source](week-10/homework/) |https://youtu.be/iyXsrkgiSWw |
 | [11](week-11/) | Homework 11 — Contact manager in MVC | [Source](week-11/homework/) | [Homework 11 demo](https://youtu.be/3rI7soZB_GQ) |
 | [12](week-12/) | Homework 12 — Product management system | [Source](week-12/homework/) | [Homework 12 demo](https://youtu.be/k6BhoD6ImM0) |
 | [13](week-13/) | Homework 13 — Product authentication | [Pending](week-13/homework/) | Pending |
