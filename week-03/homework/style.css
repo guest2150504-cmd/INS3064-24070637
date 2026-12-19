@@ -1,0 +1,80 @@
+/* Shared layout for the three survey steps. */
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    padding: 4vh 16px;
+    color: #173638;
+    background: #f6f4ee;
+    font: 16px/1.5 "Segoe UI", sans-serif;
+}
+main {
+    max-width: 680px;
+    margin: auto;
+    background: white;
+    border-radius: 22px;
+    box-shadow: 0 10px 36px #1833300d;
+}
+header {
+    padding: 28px 6%;
+    color: white;
+    background: #153c40;
+    border-radius: 22px 22px 0 0;
+}
+header p {
+    color: #ffcb96;
+    margin: 0 0 8px;
+    font-size: 0.84rem;
+    font-weight: 650;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+h1 { margin: 0; font: normal clamp(2rem, 5vw, 2.8rem) Georgia, serif; overflow-wrap: anywhere; }
+form { display: grid; gap: 18px; padding: 26px 6% 32px; }
+label, legend, dt { font-weight: 600; }
+fieldset, legend, dl, dd { margin: 0; padding: 0; border: 0; min-width: 0; }
+input, select, button { font: inherit; accent-color: #146857; }
+input:not([type="radio"], [type="checkbox"]), select {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    margin-top: 5px;
+    padding: 10px 12px;
+    color: inherit;
+    background: #fbfcfb;
+    border: 1px solid #a5b9b7;
+    border-radius: 8px;
+}
+.pair, .topics, dl div { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.options { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 7px; }
+.options label {
+    display: flex;
+    gap: 7px;
+    align-items: center;
+    font-weight: 400;
+    padding: 9px 12px;
+    border-radius: 9px;
+    background: #f1f5f3;
+    cursor: pointer;
+}
+.options label:has(:checked) { background: #d5eee4; box-shadow: inset 0 0 0 1px #35836f; }
+.options input { margin: 0; width: 17px; height: 17px; }
+.options.topics { display: grid; }
+small { display: block; margin-top: 4px; color: #a62c28; font-size: .91rem; }
+button {
+    background: #126353;
+    border: 0;
+    color: white;
+    padding: 13px 18px;
+    font-weight: 650;
+    border-radius: 9px;
+    cursor: pointer;
+}
+button:hover { background: #0d4d41; }
+:focus-visible { outline: 3px solid #2979ac; outline-offset: 3px; }
+dl div { padding: 14px 0; border-bottom: 1px solid #dfe8e4; }
+dd { overflow-wrap: anywhere; }
+@media (max-width: 540px) {
+    .pair, .topics, dl div { grid-template-columns: 1fr; }
+    dl div { gap: 3px; }
+    .options label { flex: 1 0 auto; }
+}

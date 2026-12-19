@@ -11,6 +11,7 @@
 | --- | --- | --- | --- |
 | 01 | Personal portfolio | [Homework 1](week-01/homework/portfolio.php) | Pending |
 | 02 | Student grade calculator | [Homework 2](week-02/homework/grade_calculator.php) | Pending |
+| 03 | Registration and survey | [Homework 3](week-03/homework/) | Pending |
 | 04 | University database | [SQL](week-04/homework/university_db.sql) |https://youtu.be/BRNV1zFD2wA |
 | 05 | University queries | [SQL](week-05/homework/university_queries.sql) |https://youtu.be/_-N8hk8-KXA |
 | 06 | Bookstore database and ERD | [Homework 6](week-06/homework/) | [Homework 6 demo](https://youtu.be/5o7L1IxZKIc) |
