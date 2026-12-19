@@ -1,7 +1,5 @@
 # Week 03 — Dynamic websites and forms
 
-[Exercise 03](exercise/) — Contact and calculator forms. Source and video pending.
-
 [Homework 03](homework/) — Registration and survey · [Homework 03 demo](https://youtu.be/jrCcJvod3kk)
 
 ## Key takeaways

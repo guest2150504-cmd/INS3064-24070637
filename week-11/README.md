@@ -1,7 +1,5 @@
 # Week 11 — Programming techniques
 
-[Exercise 11](exercise/) — Product model and MVC project. Source and video pending.
-
 [Homework 11](homework/) — Contact manager in MVC · [Homework 11 demo](https://youtu.be/3rI7soZB_GQ)
 
 ## Key takeaways

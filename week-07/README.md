@@ -1,7 +1,5 @@
 # Week 07 — Advanced SQL
 
-[Exercise 07](exercise/) — Joins and aggregate reports. Source and video pending.
-
 [Homework 07](homework/) — Advanced bookstore queries · [Homework 07 demo](https://youtu.be/1u7Hg6U-62I)
 
 ## Key takeaways

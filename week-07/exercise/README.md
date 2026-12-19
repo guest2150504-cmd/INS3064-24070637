@@ -3,7 +3,3 @@
 ## Task
 
 Joins and aggregate reports.
-
-## Submission status
-
-Exercise source files and the demo link are pending.
