@@ -1,0 +1,19 @@
+# Local development
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+vendor/
+node_modules/
+.runtime/
+*.log
+.env
+.env.*
+!.env.example
+
+# Videos and archives
+*.mp4
+*.mkv
+*.mov
+*.zip
+*.rar

@@ -4,4 +4,4 @@ Start Apache and MySQL in XAMPP. Import setup.sql using phpMyAdmin. Copy this di
 
 In the 1–2 minute demo, add a temporary contact, edit its notes, search for its email and confirm deletion. Show the prepared INSERT and UPDATE in editor.php and DELETE in delete.php.
 
-Homework 10 demo — recording pending.
+Homework 10 demo — replacement video needed.
