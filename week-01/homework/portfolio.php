@@ -7,10 +7,10 @@ $fullName = 'Nguyễn Đức Thịnh';
 $initials = 'NT';
 $studentId = '24070637';
 $university = 'International School, Vietnam National University, Hanoi';
-$bio = "I study at the $university. I enjoy turning everyday tasks into small web applications, from a contact manager to a calculator that explains input errors.";
+$bio = "I study Management Information Systems (MIS) at the $university. I enjoy turning everyday tasks into small web applications, from a contact manager to a calculator that explains input errors.";
 $education = [
-    ['stage' => 'University', 'details' => $university],
-    ['stage' => 'Secondary education', 'details' => 'High school diploma, Vietnam'],
+    ['stage' => 'Management Information Systems (MIS)', 'details' => $university . ' (VNU-IS)'],
+    ['stage' => 'Secondary education', 'details' => 'Trung Văn High School'],
 ];
 $skills = [
     'HTML & CSS' => 'Intermediate',
@@ -18,7 +18,7 @@ $skills = [
     'MySQL' => 'Intermediate',
     'JavaScript' => 'Beginner',
 ];
-$interests = ['Web design', 'Digital commerce', 'English language learning'];
+$interests = ['Singing', 'Drawing', 'Watching movies and TV series'];
 
 // Format the page title and the server time for this request.
 $pageTitle = $fullName . ' | Student portfolio';
