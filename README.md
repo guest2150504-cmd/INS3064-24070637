@@ -9,7 +9,7 @@
 
 | Week | Assignment | Source | Video |
 | --- | --- | --- | --- |
-| 01 | Personal portfolio | [Homework 1](week-01/homework/portfolio.php) | Pending |
+| 01 | Personal portfolio | [Homework 1](week-01/homework/portfolio.php) |https://youtu.be/X8xzS3LD8n0 |
 | 02 | Student grade calculator | [Homework 2](week-02/homework/grade_calculator.php) | Pending |
 | 03 | Registration and survey | [Homework 3](week-03/homework/) | Pending |
 | 04 | University database | [SQL](week-04/homework/university_db.sql) |https://youtu.be/BRNV1zFD2wA |
