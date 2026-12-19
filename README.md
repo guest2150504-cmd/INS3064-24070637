@@ -10,7 +10,7 @@
 | Week | Assignment | Source | Video |
 | --- | --- | --- | --- |
 | 04 | University database | [SQL](week-04/homework/university_db.sql) |https://youtu.be/BRNV1zFD2wA |
-| 05 | University queries | [SQL](week-05/homework/university_queries.sql) | Pending |
+| 05 | University queries | [SQL](week-05/homework/university_queries.sql) |https://youtu.be/_-N8hk8-KXA |
 | 06 | Bookstore database and ERD | [Homework 6](week-06/homework/) | [Homework 6 demo](https://youtu.be/5o7L1IxZKIc) |
 | 07 | Bookstore queries | [SQL](week-07/homework/bookstore_queries.sql) | [Homework 7 demo](https://youtu.be/1u7Hg6U-62I) |
 | 08 | Midterm | [Midterm record](week-08/midterm/) | Midterm exam; no weekly homework |
