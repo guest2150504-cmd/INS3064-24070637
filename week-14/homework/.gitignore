@@ -1,0 +1,7 @@
+.runtime/
+product_app/public/uploads/*
+!product_app/public/uploads/.gitkeep
+!product_app/public/uploads/.htaccess
+*.mp4
+*.mkv
+.env
