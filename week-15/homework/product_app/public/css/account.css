@@ -1,0 +1,31 @@
+body{background:#f7f6f1}
+.mark{display:inline-block;width:21px;height:21px;border-radius:11px 11px 2px 2px;background:#ff9861;vertical-align:-2px;margin-right:10px;box-shadow:inset 0 -6px #ffc695}
+header strong{letter-spacing:-.6px}
+header button{padding:7px 13px;border:1px solid #62877e;background:transparent;font-size:14px}
+.edition,aside span{font-size:11px;font-weight:600;letter-spacing:1.7px}
+.edition{color:#c2d7cf}
+.entry{display:grid;grid-template-columns:44% 56%;overflow:hidden;background:white;border-radius:20px;box-shadow:0 14px 48px #233c3512;border:1px solid #dedfd6;margin:2vh auto;width:min(100%,920px)}
+aside{display:flex;flex-direction:column;background:#e8ddc7}
+aside svg{width:100%;height:0;min-height:360px;flex:1;object-fit:cover;display:block}
+aside div{display:flex;justify-content:space-between;align-items:center;background:#e6cfaa;padding:22px 26px}
+aside b{font:italic 21px Georgia}
+.account{padding:40px clamp(28px,5vw,66px);align-self:center}
+.account h1{font-size:36px;letter-spacing:-1.4px;margin:0 0 6px}
+.account form{padding:24px 0;gap:16px}
+.account input{padding:11px 13px}
+.account button{padding:13px}
+.account label,.form label{font-size:14px}
+.check{display:flex;gap:9px;align-items:center;font-weight:400}
+.check input{margin:0;width:17px;height:17px;accent-color:#116954}
+[role=alert]{padding:13px 16px;margin:8px 0 16px}
+:focus-visible{outline:3px solid #c27832;outline-offset:2px}
+@media(max-width:740px){
+.entry{display:block;max-width:480px}
+aside{display:none}
+.account{padding:26px}
+.edition{letter-spacing:.6px;font-size:10px}
+header strong{flex-basis:100%}
+header nav{padding:12px 0;flex-wrap:wrap;gap:14px}
+.account h1{font-size:30px}
+.actions{flex-wrap:wrap}
+}

@@ -1,0 +1,7 @@
+Options -Indexes -ExecCGI
+<FilesMatch "(?i)^(?![0-9a-f]{32}\.(?:jpe?g|png|gif)$)">
+    Require all denied
+</FilesMatch>
+<FilesMatch "(?i)^[0-9a-f]{32}\.(?:jpe?g|png|gif)$">
+    SetHandler default-handler
+</FilesMatch>

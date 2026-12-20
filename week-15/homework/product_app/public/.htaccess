@@ -1,0 +1,4 @@
+Options -Indexes -MultiViews
+DirectoryIndex index.php
+RewriteEngine On
+RewriteRule ^(login|register|api(?:/.*)?)$ index.php [END]

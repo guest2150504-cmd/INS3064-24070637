@@ -25,6 +25,6 @@
 | [12](week-12/) | Homework 12 — Product management system | [Source](week-12/homework/) | [Homework 12 demo](https://youtu.be/k6BhoD6ImM0) |
 | [13](week-13/) | Homework 13 — Product authentication | [Source](week-13/homework/) | [https://youtu.be/nQru0vfce_0](week-13/homework/DEMO.md)
 | [14](week-14/) | Homework 14 — Product security audit | [Source](week-14/homework/) |https://youtu.be/VRaHNIW3XnA|
-| [15](week-15/) | Homework 15 — AJAX product search | [Pending](week-15/homework/) | Pending |
+| [15](week-15/) | Homework 15 — AJAX product search | [Source](week-15/homework/) | Pending · [Recording guide](week-15/homework/DEMO.md) |
 
 [Week 12 setup and walkthrough](week-12/homework/)
